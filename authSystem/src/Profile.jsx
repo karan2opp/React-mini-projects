@@ -65,6 +65,10 @@ const handleLogout = async () => {
           </p>
         </div>
 
+        <button onClick={() => navigate("/speech")} style={{backgroundColor: '#2196F3', marginBottom: '10px'}}>
+          Go to Speech to Text
+        </button>
+
         <button onClick={handleLogout}>
           Logout
         </button>
