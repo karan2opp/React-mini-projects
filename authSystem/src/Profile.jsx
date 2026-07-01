@@ -65,6 +65,10 @@ const handleLogout = async () => {
           </p>
         </div>
 
+        <button onClick={() => navigate("/todo")} style={{backgroundColor: '#4CAF50', marginBottom: '10px'}}>
+          Go to Todo List
+        </button>
+
         <button onClick={handleLogout}>
           Logout
         </button>
